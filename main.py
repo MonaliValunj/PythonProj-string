@@ -17,3 +17,21 @@
 # print(messages[12:])
 # print(messages[:-1])
 
+
+# repetition operator
+# messages = "Hello Python!"
+# print('=' *27)
+# print(messages * 2)
+# print('=' *27)
+
+
+#search in the string using in keyword
+# spam = " Congratulations! You've won a million dollars."
+# print('million' in spam)
+# print(' million ' in spam)
+# print('on' in spam)
+# print('Million' in spam)
+# print(' dollars ' in spam)
+
+# using if to check string
+spam = " Congratulations! You've won a million dollars."
